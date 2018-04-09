@@ -1,12 +1,12 @@
 == JSON template ==
 
 {
-::::[[#ID|"id"]]: "choice_id",
-::::[[#Text ID|"textId"]]: "localized_text_id",
-::::[[#CanShow|"canShow"]]: "canShow_registered_delegate_id",
-::::[[#OnSelected|"onSelected"]]: "onSelected_registered_delegate_id",
-::::[[#NavigateTo|"navigateTo"]]: "next_node_id",
-::::[[#Comment|"comment"]]: "comment text"
+::::[[ConversationChoiceJsonData#ID|"id"]]: "choice_id",
+::::[[ConversationChoiceJsonData#Text ID|"textId"]]: "localized_text_id",
+::::[[ConversationChoiceJsonData#CanShow|"canShow"]]: "canShow_registered_delegate_id",
+::::[[ConversationChoiceJsonData#OnSelected|"onSelected"]]: "onSelected_registered_delegate_id",
+::::[[ConversationChoiceJsonData#NavigateTo|"navigateTo"]]: "next_node_id",
+::::[[ConversationChoiceJsonData#Comment|"comment"]]: "comment text"
 }
 
 == Properties ==
