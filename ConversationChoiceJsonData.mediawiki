@@ -1,0 +1,30 @@
+== JSON template ==
+
+{
+::::[[#ID|"id"]]: "choice_id",
+::::[[#Text ID|"textId"]]: "localized_text_id",
+::::[[#CanShow|"canShow"]]: "canShow_registered_delegate_id",
+::::[[#OnSelected|"onSelected"]]: "onSelected_registered_delegate_id",
+::::[[#NavigateTo|"navigateTo"]]: "next_node_id",
+::::[[#Comment|"comment"]]: "comment text"
+}
+
+== Properties ==
+
+===ID===
+===Text ID===
+===CanShow===
+===OnSelected===
+===NavigateTo===
+'''Type:''' string
+
+'''Usage:''': identifier
+
+'''Description:''' Identifies the node linked to the current dialogue choice. The dialogue manager will automatically navigate to the specified node if OnSelected delegate is not specified.
+
+===Comment===
+'''Type:''' string
+
+'''Usage:''': text container
+
+'''Description:''' This property will not be deserialized. It acts a simple comment by the JSON file author. Can be used to remarks something about the current object.
