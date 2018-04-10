@@ -1,0 +1,1 @@
+Classes that implements this interface are used to export localization strings from generic sources.
