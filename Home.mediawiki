@@ -10,12 +10,17 @@ The conversation can be "weakly" scripted using JSON only properties, like [[Con
 
 == Concepts ==
 
+== C# Interfaces ==
+
+* [[IConversationsLocalesImporter]]
+* [[IJsonConverter]]
+
 == C# Classes ==
 
 * [[ConversationManager]]
 * [[Conversation]]
 ** [[ConversationNode]]
-** [[ConversationChoice]]
+*** [[ConversationChoice]]
 ** [[ConversationHandlerBase]]
 
 == C# Delegates ==
@@ -25,4 +30,6 @@ The conversation can be "weakly" scripted using JSON only properties, like [[Con
 
 == JSON Templates ==
 
-* [[ConversationChoiceJsonData]]
+* [[ConversationJsonData]]
+** [[ConversationNodeJsonData]]
+*** [[ConversationChoiceJsonData]]
