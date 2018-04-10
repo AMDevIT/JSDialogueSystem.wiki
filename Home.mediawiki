@@ -13,6 +13,15 @@ The conversation can be "weakly" scripted using JSON only properties, like [[Con
 == C# Classes ==
 
 * [[ConversationManager]]
+* [[Conversation]]
+** [[ConversationNode]]
+** [[ConversationChoice]]
+** [[ConversationHandlerBase]]
+
+== C# Delegates ==
+
+* [[DialogueSystemCallbackDelegate]]
+* [[DialogueSystemCanExecuteDelegate]]
 
 == JSON Templates ==
 
