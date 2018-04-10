@@ -12,15 +12,43 @@
 == Properties ==
 
 ===ID===
+'''Type:''' string
+
+'''Usage:''': identifier
+
+'''Description:''' Identifies the current choice.
+
 ===Text ID===
+'''Type:''' string
+
+'''Usage:''': identifier
+
+'''Description:''' Identifies the text inside the localization dictionary of the [[ConversationManager]].
+
+
 ===CanShow===
+'''Type:''' string
+
+'''Usage:''': identifier
+
+'''Description:''' Identifies the delegate that must be executed before show the choice to determine if the current choice must be presented to the user.
+
+
 ===OnSelected===
+'''Type:''' string
+
+'''Usage:''': identifier
+
+'''Description:''' Identifies the delegate that must be executed when the user select the choice from the list.
+
+
 ===NavigateTo===
 '''Type:''' string
 
 '''Usage:''': identifier
 
 '''Description:''' Identifies the node linked to the current dialogue choice. The dialogue manager will automatically navigate to the specified node if OnSelected delegate is not specified.
+
 
 ===Comment===
 '''Type:''' string
