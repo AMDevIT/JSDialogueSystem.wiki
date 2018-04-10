@@ -10,6 +10,8 @@ The conversation can be "weakly" scripted using JSON only properties, like [[Con
 
 == Concepts ==
 
+* [[Neutrality against localization implementation]]
+
 == C# Interfaces ==
 
 * [[IConversationsLocalesImporter]]
