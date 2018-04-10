@@ -1,0 +1,1 @@
+ConversationManager is the root class of the JSDialogueSystem. It manages the execution of the [[Conversations fetch procedure|fetched]] conversations, stores the variables and contains the localized strings.
